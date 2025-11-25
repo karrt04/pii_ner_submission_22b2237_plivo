@@ -1,0 +1,150 @@
+{"id": "utt_00000", "text": "the information john13 at gmail dot com you requested is as follows", "entities": [{"start": 16, "end": 39, "label": "EMAIL"}]}
+{"id": "utt_00001", "text": "the chennai user has provided some additional details", "entities": [{"start": 4, "end": 11, "label": "CITY"}]}
+{"id": "utt_00002", "text": "the user has provided zero eight eight six one two nine six two two four two five zero four eight some additional details", "entities": [{"start": 22, "end": 97, "label": "CREDIT_CARD"}]}
+{"id": "utt_00003", "text": "i am john10 at yahoo dot com sharing the necessary data with you", "entities": [{"start": 5, "end": 28, "label": "EMAIL"}]}
+{"id": "utt_00004", "text": "zero zero one four two five six one three four nine seven five eight five five i am sharing the necessary data with you", "entities": [{"start": 0, "end": 78, "label": "CREDIT_CARD"}]}
+{"id": "utt_00005", "text": "please note the details mentioned john28 at iitb dot ac dot in here", "entities": [{"start": 34, "end": 62, "label": "EMAIL"}]}
+{"id": "utt_00006", "text": "the anita reddy information you requested is as follows", "entities": [{"start": 4, "end": 15, "label": "PERSON_NAME"}]}
+{"id": "utt_00007", "text": "the information you maria singh requested is as follows", "entities": [{"start": 20, "end": 31, "label": "PERSON_NAME"}]}
+{"id": "utt_00008", "text": "you can three six three nine two five zero nine six nine find the required value below", "entities": [{"start": 8, "end": 56, "label": "PHONE"}]}
+{"id": "utt_00009", "text": "you can find the required october 9 2021 value below", "entities": [{"start": 26, "end": 40, "label": "DATE"}]}
+{"id": "utt_00010", "text": "the information you requested is as four seven four eight five one one one three eight five five seven six three three follows", "entities": [{"start": 36, "end": 118, "label": "CREDIT_CARD"}]}
+{"id": "utt_00011", "text": "you can hyderabad find the required value below", "entities": [{"start": 8, "end": 17, "label": "CITY"}]}
+{"id": "utt_00012", "text": "the bandra kurla information you requested is as follows", "entities": [{"start": 4, "end": 16, "label": "LOCATION"}]}
+{"id": "utt_00013", "text": "the karthik fernandez user has provided some additional details", "entities": [{"start": 4, "end": 21, "label": "PERSON_NAME"}]}
+{"id": "utt_00014", "text": "the user has provided nine three nine four three seven six two nine six some additional details", "entities": [{"start": 22, "end": 71, "label": "PHONE"}]}
+{"id": "utt_00015", "text": "rahul29 at iitb dot ac dot in the user has provided some additional details", "entities": [{"start": 0, "end": 29, "label": "EMAIL"}]}
+{"id": "utt_00016", "text": "you can find the required value below seven one four five six five five eight zero four", "entities": [{"start": 38, "end": 87, "label": "PHONE"}]}
+{"id": "utt_00017", "text": "the user has provided some additional sita95 at yahoo dot com details", "entities": [{"start": 38, "end": 61, "label": "EMAIL"}]}
+{"id": "utt_00018", "text": "you june 7 2017 can find the required value below", "entities": [{"start": 4, "end": 15, "label": "DATE"}]}
+{"id": "utt_00019", "text": "please note the details mentioned here rahul95 at iitb dot ac dot in", "entities": [{"start": 39, "end": 68, "label": "EMAIL"}]}
+{"id": "utt_00020", "text": "the user has provided powai some additional details", "entities": [{"start": 22, "end": 27, "label": "LOCATION"}]}
+{"id": "utt_00021", "text": "the user has rahul88 at yahoo dot com provided some additional details", "entities": [{"start": 13, "end": 37, "label": "EMAIL"}]}
+{"id": "utt_00022", "text": "you maria95 at iitb dot ac dot in can find the required value below", "entities": [{"start": 4, "end": 33, "label": "EMAIL"}]}
+{"id": "utt_00023", "text": "you can find the required value karthik kapoor below", "entities": [{"start": 32, "end": 46, "label": "PERSON_NAME"}]}
+{"id": "utt_00024", "text": "you can find the arjun kapoor required value below", "entities": [{"start": 17, "end": 29, "label": "PERSON_NAME"}]}
+{"id": "utt_00025", "text": "the user has provided some additional details arjun kapoor", "entities": [{"start": 46, "end": 58, "label": "PERSON_NAME"}]}
+{"id": "utt_00026", "text": "you can find six seven eight four four five eight nine nine four three one four six four eight the required value below", "entities": [{"start": 13, "end": 94, "label": "CREDIT_CARD"}]}
+{"id": "utt_00027", "text": "please note the maria87 at gmail dot com details mentioned here", "entities": [{"start": 16, "end": 40, "label": "EMAIL"}]}
+{"id": "utt_00028", "text": "the user has whitefield provided some additional details", "entities": [{"start": 13, "end": 23, "label": "LOCATION"}]}
+{"id": "utt_00029", "text": "i am john71 at iitb dot ac dot in sharing the necessary data with you", "entities": [{"start": 5, "end": 33, "label": "EMAIL"}]}
+{"id": "utt_00030", "text": "you john patel can find the required value below", "entities": [{"start": 4, "end": 14, "label": "PERSON_NAME"}]}
+{"id": "utt_00031", "text": "you can find the required value may 25 2019 below", "entities": [{"start": 32, "end": 43, "label": "DATE"}]}
+{"id": "utt_00032", "text": "delhi the information you requested is as follows", "entities": [{"start": 0, "end": 5, "label": "CITY"}]}
+{"id": "utt_00033", "text": "i one two six eight one zero eight nine six three two zero five eight eight zero am sharing the necessary data with you", "entities": [{"start": 2, "end": 80, "label": "CREDIT_CARD"}]}
+{"id": "utt_00034", "text": "please note the details mentioned here karthik sharma", "entities": [{"start": 39, "end": 53, "label": "PERSON_NAME"}]}
+{"id": "utt_00035", "text": "the user has hinjewadi provided some additional details", "entities": [{"start": 13, "end": 22, "label": "LOCATION"}]}
+{"id": "utt_00036", "text": "the information you requested is as one five zero six eight four six eight five nine zero nine zero six zero one follows", "entities": [{"start": 36, "end": 112, "label": "CREDIT_CARD"}]}
+{"id": "utt_00037", "text": "i am sharing the necessary data with three four three two six three six one eight zero you", "entities": [{"start": 37, "end": 86, "label": "PHONE"}]}
+{"id": "utt_00038", "text": "you can anita19 at gmail dot com find the required value below", "entities": [{"start": 8, "end": 32, "label": "EMAIL"}]}
+{"id": "utt_00039", "text": "the user has provided some additional details may 24 1991", "entities": [{"start": 46, "end": 57, "label": "DATE"}]}
+{"id": "utt_00040", "text": "you can find the required december 3 1994 value below", "entities": [{"start": 26, "end": 41, "label": "DATE"}]}
+{"id": "utt_00041", "text": "i john singh am sharing the necessary data with you", "entities": [{"start": 2, "end": 12, "label": "PERSON_NAME"}]}
+{"id": "utt_00042", "text": "i am sharing the necessary data with rahul93 at iitb dot ac dot in you", "entities": [{"start": 37, "end": 66, "label": "EMAIL"}]}
+{"id": "utt_00043", "text": "please note the details mentioned four nine seven five two nine eight eight six three here", "entities": [{"start": 34, "end": 85, "label": "PHONE"}]}
+{"id": "utt_00044", "text": "i am sharing the necessary data with you rahul22 at iitb dot ac dot in", "entities": [{"start": 41, "end": 70, "label": "EMAIL"}]}
+{"id": "utt_00045", "text": "i am sharing the necessary data with you bandra kurla", "entities": [{"start": 41, "end": 53, "label": "LOCATION"}]}
+{"id": "utt_00046", "text": "please note six nine five zero four three two six four seven the details mentioned here", "entities": [{"start": 12, "end": 60, "label": "PHONE"}]}
+{"id": "utt_00047", "text": "the user has provided some additional two eight seven zero six one six two six one details", "entities": [{"start": 38, "end": 82, "label": "PHONE"}]}
+{"id": "utt_00048", "text": "i zero five one zero zero seven seven eight seven one zero nine nine eight three six am sharing the necessary data with you", "entities": [{"start": 2, "end": 84, "label": "CREDIT_CARD"}]}
+{"id": "utt_00049", "text": "i am eight four three six zero nine zero five nine seven four zero nine six one seven sharing the necessary data with you", "entities": [{"start": 5, "end": 85, "label": "CREDIT_CARD"}]}
+{"id": "utt_00050", "text": "please hyderabad note the details mentioned here", "entities": [{"start": 7, "end": 16, "label": "CITY"}]}
+{"id": "utt_00051", "text": "the information you requested is as follows sita70 at gmail dot com", "entities": [{"start": 44, "end": 67, "label": "EMAIL"}]}
+{"id": "utt_00052", "text": "i am sharing the arjun patel necessary data with you", "entities": [{"start": 17, "end": 28, "label": "PERSON_NAME"}]}
+{"id": "utt_00053", "text": "i am sharing delhi the necessary data with you", "entities": [{"start": 13, "end": 18, "label": "CITY"}]}
+{"id": "utt_00054", "text": "hyderabad please note the details mentioned here", "entities": [{"start": 0, "end": 9, "label": "CITY"}]}
+{"id": "utt_00055", "text": "you can find the required value one nine eight two six five four nine two eight five zero three five one seven below", "entities": [{"start": 32, "end": 110, "label": "CREDIT_CARD"}]}
+{"id": "utt_00056", "text": "the information you requested is as seven six zero seven seven nine five two seven two follows", "entities": [{"start": 36, "end": 86, "label": "PHONE"}]}
+{"id": "utt_00057", "text": "i am sharing the necessary five five seven two zero four four three six zero five six zero six four one data with you", "entities": [{"start": 27, "end": 103, "label": "CREDIT_CARD"}]}
+{"id": "utt_00058", "text": "october 7 2018 i am sharing the necessary data with you", "entities": [{"start": 0, "end": 14, "label": "DATE"}]}
+{"id": "utt_00059", "text": "the information you requested is as hinjewadi follows", "entities": [{"start": 36, "end": 45, "label": "LOCATION"}]}
+{"id": "utt_00060", "text": "please note the nine eight two four three eight zero two one five details mentioned here", "entities": [{"start": 16, "end": 65, "label": "PHONE"}]}
+{"id": "utt_00061", "text": "one one two zero three three eight two one six please note the details mentioned here", "entities": [{"start": 0, "end": 46, "label": "PHONE"}]}
+{"id": "utt_00062", "text": "you can find the required value five four nine eight eight one six six two nine below", "entities": [{"start": 32, "end": 79, "label": "PHONE"}]}
+{"id": "utt_00063", "text": "the information you requested zero six zero eight one nine zero nine nine nine is as follows", "entities": [{"start": 30, "end": 78, "label": "PHONE"}]}
+{"id": "utt_00064", "text": "the information you requested is chennai as follows", "entities": [{"start": 33, "end": 40, "label": "CITY"}]}
+{"id": "utt_00065", "text": "please anita46 at iitb dot ac dot in note the details mentioned here", "entities": [{"start": 7, "end": 36, "label": "EMAIL"}]}
+{"id": "utt_00066", "text": "the information three six five four three two six six three zero you requested is as follows", "entities": [{"start": 16, "end": 64, "label": "PHONE"}]}
+{"id": "utt_00067", "text": "please note the details four seven four two three seven eight five one three nine four four one one five mentioned here", "entities": [{"start": 24, "end": 104, "label": "CREDIT_CARD"}]}
+{"id": "utt_00068", "text": "i am sharing the necessary eight seven three seven five two seven seven seven one zero five two four one one data with you", "entities": [{"start": 27, "end": 108, "label": "CREDIT_CARD"}]}
+{"id": "utt_00069", "text": "please note the details mentioned here john patel", "entities": [{"start": 39, "end": 49, "label": "PERSON_NAME"}]}
+{"id": "utt_00070", "text": "the information you requested eight zero two six five four five nine nine zero one eight one six seven two is as follows", "entities": [{"start": 30, "end": 106, "label": "CREDIT_CARD"}]}
+{"id": "utt_00071", "text": "the information you requested is as follows zero zero five five eight four two three one seven", "entities": [{"start": 44, "end": 94, "label": "PHONE"}]}
+{"id": "utt_00072", "text": "please five two nine three two five two two two zero nine eight six three three eight note the details mentioned here", "entities": [{"start": 7, "end": 85, "label": "CREDIT_CARD"}]}
+{"id": "utt_00073", "text": "the information you requested is as november 24 2003 follows", "entities": [{"start": 36, "end": 52, "label": "DATE"}]}
+{"id": "utt_00074", "text": "the user has whitefield provided some additional details", "entities": [{"start": 13, "end": 23, "label": "LOCATION"}]}
+{"id": "utt_00075", "text": "bandra kurla you can find the required value below", "entities": [{"start": 0, "end": 12, "label": "LOCATION"}]}
+{"id": "utt_00076", "text": "the information you requested is as follows december 21 2014", "entities": [{"start": 44, "end": 60, "label": "DATE"}]}
+{"id": "utt_00077", "text": "i five zero nine three six six three three two four three six six two seven nine am sharing the necessary data with you", "entities": [{"start": 2, "end": 80, "label": "CREDIT_CARD"}]}
+{"id": "utt_00078", "text": "the user chennai has provided some additional details", "entities": [{"start": 9, "end": 16, "label": "CITY"}]}
+{"id": "utt_00079", "text": "the information you requested is as arjun44 at yahoo dot com follows", "entities": [{"start": 36, "end": 60, "label": "EMAIL"}]}
+{"id": "utt_00080", "text": "you can find the required january 26 2024 value below", "entities": [{"start": 26, "end": 41, "label": "DATE"}]}
+{"id": "utt_00081", "text": "i am sharing the necessary data with you john90 at iitb dot ac dot in", "entities": [{"start": 41, "end": 69, "label": "EMAIL"}]}
+{"id": "utt_00082", "text": "please note the details mentioned here whitefield", "entities": [{"start": 39, "end": 49, "label": "LOCATION"}]}
+{"id": "utt_00083", "text": "the andheri east user has provided some additional details", "entities": [{"start": 4, "end": 16, "label": "LOCATION"}]}
+{"id": "utt_00084", "text": "the information you powai requested is as follows", "entities": [{"start": 20, "end": 25, "label": "LOCATION"}]}
+{"id": "utt_00085", "text": "the user has provided some additional andheri east details", "entities": [{"start": 38, "end": 50, "label": "LOCATION"}]}
+{"id": "utt_00086", "text": "i am sharing the powai necessary data with you", "entities": [{"start": 17, "end": 22, "label": "LOCATION"}]}
+{"id": "utt_00087", "text": "the user mumbai has provided some additional details", "entities": [{"start": 9, "end": 15, "label": "CITY"}]}
+{"id": "utt_00088", "text": "karthik fernandez please note the details mentioned here", "entities": [{"start": 0, "end": 17, "label": "PERSON_NAME"}]}
+{"id": "utt_00089", "text": "please note the karthik33 at gmail dot com details mentioned here", "entities": [{"start": 16, "end": 42, "label": "EMAIL"}]}
+{"id": "utt_00090", "text": "i nine two one one seven seven eight eight five zero am sharing the necessary data with you", "entities": [{"start": 2, "end": 52, "label": "PHONE"}]}
+{"id": "utt_00091", "text": "nine four six zero one six nine nine nine four the user has provided some additional details", "entities": [{"start": 0, "end": 46, "label": "PHONE"}]}
+{"id": "utt_00092", "text": "you can find the three nine nine one six six three one three five two seven five three three nine required value below", "entities": [{"start": 17, "end": 97, "label": "CREDIT_CARD"}]}
+{"id": "utt_00093", "text": "the information you requested is as rahul reddy follows", "entities": [{"start": 36, "end": 47, "label": "PERSON_NAME"}]}
+{"id": "utt_00094", "text": "you can find the sita69 at yahoo dot com required value below", "entities": [{"start": 17, "end": 40, "label": "EMAIL"}]}
+{"id": "utt_00095", "text": "you can find the required value powai below", "entities": [{"start": 32, "end": 37, "label": "LOCATION"}]}
+{"id": "utt_00096", "text": "i am sharing the nine three seven six two nine zero two five four necessary data with you", "entities": [{"start": 17, "end": 65, "label": "PHONE"}]}
+{"id": "utt_00097", "text": "you can chennai find the required value below", "entities": [{"start": 8, "end": 15, "label": "CITY"}]}
+{"id": "utt_00098", "text": "powai the information you requested is as follows", "entities": [{"start": 0, "end": 5, "label": "LOCATION"}]}
+{"id": "utt_00099", "text": "please arjun singh note the details mentioned here", "entities": [{"start": 7, "end": 18, "label": "PERSON_NAME"}]}
+{"id": "utt_00100", "text": "please note the zero eight four two four nine seven two five five eight four zero zero three nine details mentioned here", "entities": [{"start": 16, "end": 97, "label": "CREDIT_CARD"}]}
+{"id": "utt_00101", "text": "andheri east you can find the required value below", "entities": [{"start": 0, "end": 12, "label": "LOCATION"}]}
+{"id": "utt_00102", "text": "you can find the required one four one zero zero three three zero two five nine eight nine two one five value below", "entities": [{"start": 26, "end": 103, "label": "CREDIT_CARD"}]}
+{"id": "utt_00103", "text": "i am sharing sita46 at iitb dot ac dot in the necessary data with you", "entities": [{"start": 13, "end": 41, "label": "EMAIL"}]}
+{"id": "utt_00104", "text": "you can hinjewadi find the required value below", "entities": [{"start": 8, "end": 17, "label": "LOCATION"}]}
+{"id": "utt_00105", "text": "please note the details mentioned here zero five zero seven five eight four six six seven eight one one seven nine four", "entities": [{"start": 39, "end": 119, "label": "CREDIT_CARD"}]}
+{"id": "utt_00106", "text": "seven zero eight five three six six nine five nine i am sharing the necessary data with you", "entities": [{"start": 0, "end": 50, "label": "PHONE"}]}
+{"id": "utt_00107", "text": "april 24 2012 the user has provided some additional details", "entities": [{"start": 0, "end": 13, "label": "DATE"}]}
+{"id": "utt_00108", "text": "you six eight five two six zero eight nine five six can find the required value below", "entities": [{"start": 4, "end": 51, "label": "PHONE"}]}
+{"id": "utt_00109", "text": "you can find zero eight one seven two six nine five zero four two nine five eight four five the required value below", "entities": [{"start": 13, "end": 91, "label": "CREDIT_CARD"}]}
+{"id": "utt_00110", "text": "please note the details mentioned here hinjewadi", "entities": [{"start": 39, "end": 48, "label": "LOCATION"}]}
+{"id": "utt_00111", "text": "please note zero six six six eight nine six nine five zero three eight zero two nine three the details mentioned here", "entities": [{"start": 12, "end": 90, "label": "CREDIT_CARD"}]}
+{"id": "utt_00112", "text": "delhi the information you requested is as follows", "entities": [{"start": 0, "end": 5, "label": "CITY"}]}
+{"id": "utt_00113", "text": "please note the hyderabad details mentioned here", "entities": [{"start": 16, "end": 25, "label": "CITY"}]}
+{"id": "utt_00114", "text": "you can find the required value rahul37 at yahoo dot com below", "entities": [{"start": 32, "end": 56, "label": "EMAIL"}]}
+{"id": "utt_00115", "text": "i am sharing karthik12 at yahoo dot com the necessary data with you", "entities": [{"start": 13, "end": 39, "label": "EMAIL"}]}
+{"id": "utt_00116", "text": "i am sharing the necessary data with you anita singh", "entities": [{"start": 41, "end": 52, "label": "PERSON_NAME"}]}
+{"id": "utt_00117", "text": "eight three two seven zero one nine one seven zero i am sharing the necessary data with you", "entities": [{"start": 0, "end": 50, "label": "PHONE"}]}
+{"id": "utt_00118", "text": "i am sharing the necessary data with you karthik21 at gmail dot com", "entities": [{"start": 41, "end": 67, "label": "EMAIL"}]}
+{"id": "utt_00119", "text": "you andheri east can find the required value below", "entities": [{"start": 4, "end": 16, "label": "LOCATION"}]}
+{"id": "utt_00120", "text": "you can find the pune required value below", "entities": [{"start": 17, "end": 21, "label": "CITY"}]}
+{"id": "utt_00121", "text": "you can zero seven one zero five five one eight nine five seven four zero nine five eight find the required value below", "entities": [{"start": 8, "end": 89, "label": "CREDIT_CARD"}]}
+{"id": "utt_00122", "text": "pune the information you requested is as follows", "entities": [{"start": 0, "end": 4, "label": "CITY"}]}
+{"id": "utt_00123", "text": "you can find the required value below anita singh", "entities": [{"start": 38, "end": 49, "label": "PERSON_NAME"}]}
+{"id": "utt_00124", "text": "i four six zero zero six nine two zero zero seven three one one four six six am sharing the necessary data with you", "entities": [{"start": 2, "end": 76, "label": "CREDIT_CARD"}]}
+{"id": "utt_00125", "text": "the four zero zero three five two zero five nine eight user has provided some additional details", "entities": [{"start": 4, "end": 54, "label": "PHONE"}]}
+{"id": "utt_00126", "text": "you can find the required value below zero one three five seven four zero three three five six two six five eight two", "entities": [{"start": 38, "end": 117, "label": "CREDIT_CARD"}]}
+{"id": "utt_00127", "text": "i am sharing the necessary data with august 6 1998 you", "entities": [{"start": 37, "end": 50, "label": "DATE"}]}
+{"id": "utt_00128", "text": "please nine four two four nine zero one three seven four nine five seven two five two note the details mentioned here", "entities": [{"start": 7, "end": 85, "label": "CREDIT_CARD"}]}
+{"id": "utt_00129", "text": "the user has provided some additional details john44 at iitb dot ac dot in", "entities": [{"start": 46, "end": 74, "label": "EMAIL"}]}
+{"id": "utt_00130", "text": "chennai the user has provided some additional details", "entities": [{"start": 0, "end": 7, "label": "CITY"}]}
+{"id": "utt_00131", "text": "the user has arjun singh provided some additional details", "entities": [{"start": 13, "end": 24, "label": "PERSON_NAME"}]}
+{"id": "utt_00132", "text": "mumbai i am sharing the necessary data with you", "entities": [{"start": 0, "end": 6, "label": "CITY"}]}
+{"id": "utt_00133", "text": "i am three eight two four five five two zero three zero sharing the necessary data with you", "entities": [{"start": 5, "end": 55, "label": "PHONE"}]}
+{"id": "utt_00134", "text": "the information seven one one two seven two six five nine four you requested is as follows", "entities": [{"start": 16, "end": 62, "label": "PHONE"}]}
+{"id": "utt_00135", "text": "please note eight six six one eight two six five zero seven the details mentioned here", "entities": [{"start": 12, "end": 59, "label": "PHONE"}]}
+{"id": "utt_00136", "text": "you bandra kurla can find the required value below", "entities": [{"start": 4, "end": 16, "label": "LOCATION"}]}
+{"id": "utt_00137", "text": "you can find the arjun fernandez required value below", "entities": [{"start": 17, "end": 32, "label": "PERSON_NAME"}]}
+{"id": "utt_00138", "text": "the information you requested is as follows nine three three eight five nine four one nine nine", "entities": [{"start": 44, "end": 95, "label": "PHONE"}]}
+{"id": "utt_00139", "text": "the information you february 19 2002 requested is as follows", "entities": [{"start": 20, "end": 36, "label": "DATE"}]}
+{"id": "utt_00140", "text": "you can arjun fernandez find the required value below", "entities": [{"start": 8, "end": 23, "label": "PERSON_NAME"}]}
+{"id": "utt_00141", "text": "hinjewadi i am sharing the necessary data with you", "entities": [{"start": 0, "end": 9, "label": "LOCATION"}]}
+{"id": "utt_00142", "text": "i am sharing the necessary four zero six eight eight one nine four five eight data with you", "entities": [{"start": 27, "end": 77, "label": "PHONE"}]}
+{"id": "utt_00143", "text": "i pune am sharing the necessary data with you", "entities": [{"start": 2, "end": 6, "label": "CITY"}]}
+{"id": "utt_00144", "text": "you can karthik sharma find the required value below", "entities": [{"start": 8, "end": 22, "label": "PERSON_NAME"}]}
+{"id": "utt_00145", "text": "you can find the required nine eight eight seven zero one six two seven two value below", "entities": [{"start": 26, "end": 75, "label": "PHONE"}]}
+{"id": "utt_00146", "text": "please note the maria63 at iitb dot ac dot in details mentioned here", "entities": [{"start": 16, "end": 45, "label": "EMAIL"}]}
+{"id": "utt_00147", "text": "you can find the required value chennai below", "entities": [{"start": 32, "end": 39, "label": "CITY"}]}
+{"id": "utt_00148", "text": "i am sharing the necessary data with one six zero three three six six seven three four you", "entities": [{"start": 37, "end": 86, "label": "PHONE"}]}
+{"id": "utt_00149", "text": "please note the details mentioned rahul25 at iitb dot ac dot in here", "entities": [{"start": 34, "end": 63, "label": "EMAIL"}]}
